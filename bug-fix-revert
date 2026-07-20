@@ -1,0 +1,25 @@
+Command:
+curl -s -H "Authorization: Bearer $(gh auth token)" https://api.github.com/repos/bellatyra/github-final-project/pulls?state=all
+curl -s -H "Authorization: Bearer $(gh auth token)" https://api.github.com/repos/bellatyra/github-final-project
+
+Output (relevant excerpt):
+
+Pull Request:
+{
+  "html_url": "https://github.com/bellatyra/github-final-project/pull/1",
+  "number": 1,
+  "state": "closed",
+  "title": "Bug fix typo",
+  "merged_at": "2026-07-20T06:29:45Z",
+  "head": { "ref": "bug-fix-typo", "repo": { "full_name": "bellatyra/github-final-project" } },
+  "base": { "ref": "main" }
+}
+
+Repository (confirms fork):
+{
+  "full_name": "bellatyra/github-final-project",
+  "fork": true,
+  "parent": {
+    "full_name": "ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub"
+  }
+}
