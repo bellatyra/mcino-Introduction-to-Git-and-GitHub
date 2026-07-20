@@ -2,7 +2,7 @@
 
 ## Simple Interest Calculator
 
-calculator that calculates simple interest given principal, annual rate of interest and time period in years.1
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
 ```
 Input:
