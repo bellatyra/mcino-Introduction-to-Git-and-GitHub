@@ -1,0 +1,15 @@
+Command:
+git branch -vv
+git branch -a
+
+Output:
+* bug-fix-revert fb2d777 Fix typo
+  bug-fix-typo   c1b1caa Another small fix
+  main           fb2d777 [origin/main] Fix typo
+* bug-fix-revert
+  bug-fix-typo
+  main
+  remotes/origin/HEAD -> origin/main
+  remotes/origin/bug-fix-revert
+  remotes/origin/bug-fix-typo
+  remotes/origin/main
